@@ -1412,3 +1412,40 @@ body.nav-open {
         transform: translateY(2px) rotate(225deg);
     }
 }
+
+
+/* ==============================
+   Tighter homepage spacing
+   ============================== */
+
+.hero,
+.practice-teaser,
+.process-teaser,
+.faq-teaser,
+.process-cta { padding: 48px 0; }
+
+.practice-teaser-grid,
+.process-teaser-steps,
+.faq-list.faq-teaser-list { margin-top: 28px; }
+
+.section-header.practice-teaser-header,
+.section-header.process-teaser-header,
+.section-header.faq-teaser-header {
+    max-width: 900px;
+    margin-bottom: 28px;
+}
+
+.section-header .eyebrow { margin-bottom: 12px; }
+
+.teaser-link { margin-top: 24px; }
+
+/* Even out the Neighbourhood icon */
+.practice-teaser-item .practice-icon[viewBox="0 0 32 24"] { width: 43px; }
+
+@media (max-width: 800px) {
+    .hero,
+    .practice-teaser,
+    .process-teaser,
+    .faq-teaser,
+    .process-cta { padding: 40px 0; }
+}
