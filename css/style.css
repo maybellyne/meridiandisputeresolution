@@ -1307,3 +1307,99 @@ body.nav-open {
     }
 
 }
+/* ==============================
+   Nav Dropdown (add at the END of style.css)
+   ============================== */
+
+.nav-item {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.dropdown-toggle {
+    width: 28px;
+    height: 40px;
+    padding: 0;
+    background: none;
+    border: none;
+    color: var(--teal);
+    cursor: pointer;
+}
+
+.dropdown-toggle::before {
+    content: "";
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: translateY(-2px) rotate(45deg);
+}
+
+.dropdown-toggle[aria-expanded="true"]::before {
+    transform: translateY(2px) rotate(225deg);
+}
+
+.nav-dropdown {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 260px;
+    padding: 8px 0;
+    background: var(--background);
+    border: 1px solid var(--border);
+    box-shadow: 0 16px 32px -16px rgba(15, 23, 42, 0.2);
+    z-index: 40;
+}
+
+.nav-dropdown.is-open {
+    display: block;
+}
+
+.site-nav .nav-dropdown a {
+    display: flex;
+    padding: 8px 20px;
+    font-size: 15px;
+}
+
+.site-nav .nav-dropdown a::after {
+    display: none;
+}
+
+.site-nav .nav-dropdown a:hover,
+.site-nav .nav-dropdown a:focus-visible {
+    background: #F5F8FF;
+}
+
+@media (max-width: 800px) {
+    .nav-item {
+        flex-wrap: wrap;
+        flex-shrink: 0;
+    }
+
+    .site-nav .nav-item > a {
+        flex: 1;
+        width: auto;
+    }
+
+    .dropdown-toggle {
+        width: 56px;
+        height: 56px;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .nav-dropdown {
+        position: static;
+        width: 100%;
+        padding: 0;
+        border: none;
+        box-shadow: none;
+    }
+
+    .site-nav .nav-dropdown a {
+        padding: 14px 24px 14px 40px;
+        border-bottom: 1px solid var(--border);
+    }
+}
