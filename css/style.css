@@ -1403,3 +1403,12 @@ body.nav-open {
         border-bottom: 1px solid var(--border);
     }
 }
+@media (min-width: 801px) and (hover: hover) {
+    .nav-item:hover .nav-dropdown {
+        display: block;
+    }
+
+    .nav-item:hover .dropdown-toggle::before {
+        transform: translateY(2px) rotate(225deg);
+    }
+}
