@@ -1449,3 +1449,126 @@ body.nav-open {
     .faq-teaser,
     .process-cta { padding: 40px 0; }
 }
+
+/* ==============================
+   Practice Area Pages
+   ============================== */
+
+/* Shared breadcrumbs for all six practice-area pages */
+.practice-breadcrumb {
+    padding: 18px 0;
+    font-size: 0.9rem;
+}
+
+.practice-breadcrumb ol {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.practice-breadcrumb li + li::before {
+    content: ">";
+    display: inline-block;
+    margin: 0 10px;
+    color: var(--muted);
+}
+
+.practice-breadcrumb a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.practice-breadcrumb a:hover,
+.practice-breadcrumb a:focus-visible {
+    color: var(--teal);
+}
+
+.practice-breadcrumb [aria-current="page"] {
+    color: var(--muted);
+}
+
+/* Family & Separation page */
+.family-page {
+    padding-bottom: 1px;
+}
+
+.family-section {
+    padding: 64px 0;
+}
+
+.family-section:nth-of-type(even) {
+    background: #f7f9fa;
+}
+
+.family-section-intro {
+    max-width: 800px;
+    margin-bottom: 32px;
+}
+
+.family-expectations .family-section-intro {
+    margin-bottom: 0;
+}
+
+.family-topic-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.family-topic {
+    padding: 24px;
+    background: #fff;
+    border: 1px solid #e1e7ea;
+    border-radius: 10px;
+}
+
+.family-topic h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.family-topic p {
+    margin-bottom: 0;
+}
+
+/* Resource links within the What to Expect section */
+.family-resource-links a {
+    color: var(--teal);
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+}
+
+.family-resource-links a:hover,
+.family-resource-links a:focus-visible {
+    color: var(--navy);
+    text-decoration-thickness: 2px;
+}
+
+/* Link back to the practice-area overview */
+.family-back-wrap {
+    padding: 24px 0;
+}
+
+.family-back-link {
+    display: inline-block;
+    margin-top: 24px;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+@media (max-width: 700px) {
+    .family-topic-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .family-section {
+        padding: 44px 0;
+    }
+}
