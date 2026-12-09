@@ -1505,6 +1505,10 @@ body.nav-open {
     background: #f7f9fa;
 }
 
+.family-expectations {
+    padding-top: 48px;
+}
+
 .family-section-intro {
     max-width: 800px;
     margin-bottom: 32px;
@@ -1570,5 +1574,9 @@ body.nav-open {
 
     .family-section {
         padding: 44px 0;
+    }
+
+    .family-expectations {
+        padding-top: 44px;
     }
 }
