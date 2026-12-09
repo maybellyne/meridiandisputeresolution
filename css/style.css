@@ -1493,55 +1493,55 @@ body.nav-open {
 }
 
 /* Family & Separation page */
-.family-page {
+.practice-page {
     padding-bottom: 1px;
 }
 
-.family-section {
+.practice-section {
     padding: 64px 0;
 }
 
-.family-section:nth-of-type(even) {
+.practice-section:nth-of-type(even) {
     background: #f7f9fa;
 }
 
-.family-expectations {
+.practice-expectations {
     padding-top: 48px;
 }
 
-.family-section-intro {
+.practice-section-intro {
     max-width: 800px;
     margin-bottom: 32px;
 }
 
-.family-expectations .family-section-intro {
+.practice-expectations .practice-section-intro {
     margin-bottom: 0;
 }
 
-.family-topic-grid {
+.practice-topic-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 20px;
 }
 
-.family-topic {
+.practice-topic {
     padding: 24px;
     background: #fff;
     border: 1px solid #e1e7ea;
     border-radius: 10px;
 }
 
-.family-topic h3 {
+.practice-topic h3 {
     margin-top: 0;
     margin-bottom: 10px;
 }
 
-.family-topic p {
+.practice-topic p {
     margin-bottom: 0;
 }
 
 /* Resource links within the What to Expect section */
-.family-resource-links a {
+.practice-resource-links a {
     color: var(--teal);
     font-weight: 600;
     text-decoration: underline;
@@ -1549,18 +1549,18 @@ body.nav-open {
     text-underline-offset: 3px;
 }
 
-.family-resource-links a:hover,
-.family-resource-links a:focus-visible {
+.practice-resource-links a:hover,
+.practice-resource-links a:focus-visible {
     color: var(--navy);
     text-decoration-thickness: 2px;
 }
 
 /* Link back to the practice-area overview */
-.family-back-wrap {
+.practice-back-wrap {
     padding: 24px 0;
 }
 
-.family-back-link {
+.practice-back-link {
     display: inline-block;
     margin-top: 24px;
     text-decoration: underline;
@@ -1568,15 +1568,15 @@ body.nav-open {
 }
 
 @media (max-width: 700px) {
-    .family-topic-grid {
+    .practice-topic-grid {
         grid-template-columns: 1fr;
     }
 
-    .family-section {
+    .practice-section {
         padding: 44px 0;
     }
 
-    .family-expectations {
+    .practice-expectations {
         padding-top: 44px;
     }
 }
