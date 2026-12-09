@@ -1,19 +1,28 @@
 # Meridian Dispute Resolution Inc.
 
-> Meridian Dispute Resolution is a Saskatchewan-based mediation practice offering neutral, structured mediation for family, estate, workplace, business, and community disputes. Available virtually and in person across Canada.
+> Meridian Dispute Resolution Inc. provides mediation services across Saskatchewan, Canada. Mediation gives people a neutral setting to discuss disputes, consider options and work towards voluntary agreements.
 
-## Pages
+## Mediation Services
 
-- [Home](https://meridiandisputeresolution.ca/): Overview of Meridian's mediation services and approach.
-- [About](https://meridiandisputeresolution.ca/about.html): Background on founder and mediator Mabel Adekola.
-- [How We Help](https://meridiandisputeresolution.ca/services.html): Practice areas — family and separation, estate and elder, workplace, business and commercial, and neighbour and community mediation.
-- [How Mediation Works](https://meridiandisputeresolution.ca/the-process.html): The four-step mediation process, from initial consultation through agreement.
-- [FAQs](https://meridiandisputeresolution.ca/faq.html): Answers to common questions about cost, confidentiality, and process.
-- [Contact](https://meridiandisputeresolution.ca/contact.html): Schedule a free 30-minute consultation.
+- [Family & Separation Mediation](https://meridiandisputeresolution.ca/services/family-separation.html): Separation and divorce-related decisions, parenting arrangements, property division and financial support.
+- [Business & Commercial Mediation](https://meridiandisputeresolution.ca/services/business-commercial.html): Business partnership conflicts, contracts, unpaid invoices, customer and supplier disputes and commercial leases.
+- [Civil Mediation](https://meridiandisputeresolution.ca/services/civil.html): Personal debts, contracts, property damage, residential rental disputes and consumer or contractor issues.
+- [Estate & Elder Mediation](https://meridiandisputeresolution.ca/services/estate-elder-matters.html): Inheritance, wills, estate administration, family caregiving, living arrangements and financial or care decisions affecting older adults.
+- [Neighbourhood & Community Mediation](https://meridiandisputeresolution.ca/services/neighbourhood-community.html): Neighbour conflicts involving property boundaries, fences, noise, parking, pets, shared spaces and community associations.
+- [Workplace Mediation](https://meridiandisputeresolution.ca/services/workplace.html): Conflicts among coworkers, employees, managers and teams, including communication and working-relationship concerns.
 
-## Details
+## Other Pages
 
-- Rate: $150 CAD/hour
-- Free 30-minute initial consultation, no obligation to proceed
-- Service area: Saskatchewan, with virtual mediation available across Canada
-- Mediator holds a Qualified Mediator designation recognized by the ADR Institute of Canada (ADRIC)
+- [Home](https://meridiandisputeresolution.ca/): Overview of Meridian Dispute Resolution Inc.
+- [About](https://meridiandisputeresolution.ca/about.html): About the mediation practice and mediator.
+- [How We Help](https://meridiandisputeresolution.ca/services.html): Overview of all six practice areas.
+- [How Mediation Works](https://meridiandisputeresolution.ca/the-process.html): Mediation process and preparation.
+- [Frequently Asked Questions](https://meridiandisputeresolution.ca/faq.html): Mediation participation, costs, confidentiality and common concerns.
+- [Contact](https://meridiandisputeresolution.ca/contact.html): Arrange a free 30-minute initial consultation.
+
+## Key Information
+
+- Service area: Saskatchewan.
+- Mediation suitability is assessed before proceeding.
+- Mediation participation is voluntary, and agreement is not guaranteed.
+- Free 30-minute initial consultation.
