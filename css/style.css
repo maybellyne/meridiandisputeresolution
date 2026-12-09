@@ -1580,3 +1580,33 @@ body.nav-open {
         padding-top: 44px;
     }
 }
+
+/* Contextual navigation links in the Services overview. */
+.practice-body .practice-link {
+    margin-top: 12px;
+}
+
+.practice-link a {
+    color: var(--teal);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.practice-link a:hover,
+.practice-link a:focus-visible {
+    color: var(--navy);
+    text-decoration-thickness: 2px;
+}
+
+/* Readable, accessible contextual link against the dark process CTA. */
+.process-cta-inner p a {
+    color: #FFFFFF;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.process-cta-inner p a:hover,
+.process-cta-inner p a:focus-visible {
+    text-decoration-thickness: 2px;
+}

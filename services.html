@@ -6,7 +6,7 @@
 
     <meta name="description" content="Meridian Dispute Resolution Inc. provides structured, neutral dispute resolution services for individuals, families, workplaces, businesses, and communities.">
 
-    <title>How We Help | Meridian Dispute Resolution Inc.</title>
+    <title>Mediation Services We Offer | Meridian Dispute Resolution Inc.</title>
 
     <link rel="canonical" href="https://meridiandisputeresolution.ca/services.html">
 
@@ -16,7 +16,7 @@
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Meridian Dispute Resolution Inc.">
-    <meta property="og:title" content="How We Help | Meridian Dispute Resolution Inc.">
+    <meta property="og:title" content="Mediation Services We Offer | Meridian Dispute Resolution Inc.">
     <meta property="og:description" content="Meridian Dispute Resolution Inc. provides structured, neutral dispute resolution services for individuals, families, workplaces, businesses, and communities.">
     <meta property="og:url" content="https://meridiandisputeresolution.ca/services.html">
     <meta property="og:image" content="https://meridiandisputeresolution.ca/assets/og-image.png">
@@ -24,10 +24,11 @@
     <meta property="og:image:height" content="630">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="How We Help | Meridian Dispute Resolution Inc.">
+    <meta name="twitter:title" content="Mediation Services We Offer | Meridian Dispute Resolution Inc.">
     <meta name="twitter:description" content="Meridian Dispute Resolution Inc. provides structured, neutral dispute resolution services for individuals, families, workplaces, businesses, and communities.">
     <meta name="twitter:image" content="https://meridiandisputeresolution.ca/assets/og-image.png">
-    <script type="application/ld+json">{
+    <script type="application/ld+json">
+{
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     "@id": "https://meridiandisputeresolution.ca/#organization",
@@ -38,7 +39,9 @@
                 "@type": "Service",
                 "name": "Family and Separation Mediation",
                 "serviceType": "Dispute Resolution",
-                "description": "Mediation for families navigating separation, parenting arrangements, financial support, property division, and other disputes arising from changing family relationships."
+                "description": "Mediation for families navigating separation, parenting arrangements, financial support, property division, and other disputes arising from changing family relationships.",
+                "url": "https://meridiandisputeresolution.ca/services/family-separation.html",
+                "@id": "https://meridiandisputeresolution.ca/services/family-separation.html#service"
             }
         },
         {
@@ -47,7 +50,9 @@
                 "@type": "Service",
                 "name": "Estate and Elder Mediation",
                 "serviceType": "Dispute Resolution",
-                "description": "Mediation for disagreements involving estates, inheritance, aging, eldercare, and family responsibilities."
+                "description": "Mediation for disagreements involving estates, inheritance, aging, eldercare, and family responsibilities.",
+                "url": "https://meridiandisputeresolution.ca/services/estate-elder-matters.html",
+                "@id": "https://meridiandisputeresolution.ca/services/estate-elder-matters.html#service"
             }
         },
         {
@@ -56,7 +61,9 @@
                 "@type": "Service",
                 "name": "Workplace Mediation",
                 "serviceType": "Dispute Resolution",
-                "description": "Mediation for workplace conflict involving employees, managers, teams, and organizations."
+                "description": "Mediation for workplace conflict involving employees, managers, teams, and organizations.",
+                "url": "https://meridiandisputeresolution.ca/services/workplace.html",
+                "@id": "https://meridiandisputeresolution.ca/services/workplace.html#service"
             }
         },
         {
@@ -65,7 +72,20 @@
                 "@type": "Service",
                 "name": "Business and Commercial Mediation",
                 "serviceType": "Dispute Resolution",
-                "description": "Mediation for disputes involving businesses, partners, clients, suppliers, and other commercial relationships."
+                "description": "Mediation for disputes involving businesses, partners, clients, suppliers, and other commercial relationships.",
+                "url": "https://meridiandisputeresolution.ca/services/business-commercial.html",
+                "@id": "https://meridiandisputeresolution.ca/services/business-commercial.html#service"
+            }
+        },
+        {
+            "@type": "Offer",
+            "itemOffered": {
+                "@type": "Service",
+                "name": "Civil Mediation",
+                "serviceType": "Dispute Resolution",
+                "description": "Civil mediation for personal loans, unpaid debts, contracts, property damage, residential landlord and tenant disputes, and consumer or contractor disputes.",
+                "url": "https://meridiandisputeresolution.ca/services/civil.html",
+                "@id": "https://meridiandisputeresolution.ca/services/civil.html#service"
             }
         },
         {
@@ -74,7 +94,9 @@
                 "@type": "Service",
                 "name": "Neighbour and Community Mediation",
                 "serviceType": "Dispute Resolution",
-                "description": "Mediation for disputes between neighbours and within communities where ongoing conflict affects relationships or shared spaces."
+                "description": "Mediation for disputes between neighbours and within communities where ongoing conflict affects relationships or shared spaces.",
+                "url": "https://meridiandisputeresolution.ca/services/neighbourhood-community.html",
+                "@id": "https://meridiandisputeresolution.ca/services/neighbourhood-community.html#service"
             }
         }
     ]
@@ -111,12 +133,22 @@
             </button>
 
             <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-                <a href="about.html">About</a>
-
-                <a href="services.html" class="nav-current" aria-current="page">How We Help</a>
-                <a href="the-process.html">How Mediation Works</a>
-                <a href="faq.html">FAQs</a>
-                <a href="contact.html">Let's Talk</a>
+                <a href="/about.html">About</a>
+                <div class="nav-item">
+                    <a href="/services.html" class="nav-current" aria-current="page">How We Help</a>
+                    <button class="dropdown-toggle" type="button" aria-expanded="false" aria-controls="practice-menu" aria-label="Show practice areas"></button>
+                    <div class="nav-dropdown" id="practice-menu">
+                        <a href="/services/family-separation.html">Family &amp; Separation</a>
+                        <a href="/services/business-commercial.html">Business &amp; Commercial</a>
+                        <a href="/services/civil.html">Civil</a>
+                        <a href="/services/estate-elder-matters.html">Estate &amp; Elder Matters</a>
+                        <a href="/services/neighbourhood-community.html">Neighbourhood &amp; Community</a>
+                        <a href="/services/workplace.html">Workplace</a>
+                    </div>
+                </div>
+                <a href="/the-process.html">How Mediation Works</a>
+                <a href="/faq.html">FAQs</a>
+                <a href="/contact.html">Let's Talk</a>
             </nav>
         </div>
     </header>
@@ -203,6 +235,7 @@
                                 to work through disagreements and make informed decisions
                                 together.
                             </p>
+                        <p class="practice-link"><a href="/services/family-separation.html">Learn more about family and separation mediation</a></p>
                         </div>
                     </article>
                     <article class="practice-item">
@@ -224,6 +257,7 @@
                                 caregiving, family responsibilities, or decisions affecting 
                                 an older family member. A neutral conversation can help 
                                 clarify competing interests and develop practical arrangements. </p>
+                        <p class="practice-link"><a href="/services/estate-elder-matters.html">Learn more about estate and elder mediation</a></p>
                         </div>
 
                     </article>
@@ -247,6 +281,7 @@
                                 The focus is on addressing the issues directly and determining 
                                 whether a workable resolution is possible.
                             </p>
+                        <p class="practice-link"><a href="/services/workplace.html">Learn more about workplace mediation</a></p>
                         </div>
 
                     </article>
@@ -271,10 +306,24 @@
                                 explore options and work toward an agreement while 
                                 preserving business relationships where appropriate.
                             </p>
+                        <p class="practice-link"><a href="/services/business-commercial.html">Learn more about business and commercial mediation</a></p>
                         </div>
 
                     </article>
 
+
+                    <article class="practice-item">
+                        <div class="practice-heading">
+                            <svg viewBox="0 0 24 24" class="practice-icon" aria-hidden="true">
+                                <path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/>
+                            </svg>
+                            <h3>Civil</h3>
+                        </div>
+                        <div class="practice-body">
+                            <p>Civil mediation for disputes over unpaid debts, broken agreements, property damage, residential rentals or work that was not completed as expected. Individuals and organisations can explore practical options without having a decision imposed on them.</p>
+                            <p class="practice-link"><a href="/services/civil.html">Learn more about civil mediation</a></p>
+                        </div>
+                    </article>
 
                     <article class="practice-item">
 
@@ -289,7 +338,7 @@
                                     <path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
                                 </g>
                             </svg>
-                            <h3>Neighbour &amp; Community</h3>
+                            <h3>Neighbourhood &amp; Community</h3>
                         </div>
 
                         <div class="practice-body">
@@ -300,6 +349,7 @@
                                 setting to address the issues and develop practical arrangements 
                                 for moving forward.
                             </p>
+                        <p class="practice-link"><a href="/services/neighbourhood-community.html">Learn more about neighbourhood and community mediation</a></p>
                         </div>
 
                     </article>
