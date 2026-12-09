@@ -1454,9 +1454,9 @@ body.nav-open {
    Practice Area Pages
    ============================== */
 
-/* Shared breadcrumbs for all six practice-area pages */
+/* Shared breadcrumb navigation for the six practice areas. */
 .practice-breadcrumb {
-    padding: 18px 0;
+    padding: 18px 0 8px;
     font-size: 0.9rem;
 }
 
@@ -1464,32 +1464,86 @@ body.nav-open {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 0;
+    gap: 6px;
     margin: 0;
     padding: 0;
     list-style: none;
 }
 
+.practice-breadcrumb li {
+    display: inline-flex;
+    align-items: center;
+    min-height: 32px;
+}
+
 .practice-breadcrumb li + li::before {
-    content: ">";
+    content: "";
     display: inline-block;
-    margin: 0 10px;
-    color: var(--muted);
+    width: 6px;
+    height: 6px;
+    margin: 0 10px 0 6px;
+    border-top: 1.5px solid var(--muted);
+    border-right: 1.5px solid var(--muted);
+    transform: rotate(45deg);
+    opacity: 0.75;
 }
 
 .practice-breadcrumb a {
-    color: inherit;
-    text-decoration: underline;
-    text-underline-offset: 3px;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 5px 7px;
+    margin: 0 -7px;
+    border-radius: 5px;
+    color: var(--navy);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.breadcrumb-home-icon {
+    width: 15px;
+    height: 15px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    flex-shrink: 0;
 }
 
 .practice-breadcrumb a:hover,
 .practice-breadcrumb a:focus-visible {
     color: var(--teal);
+    background: #f0f7f7;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.practice-breadcrumb a:focus-visible {
+    outline: 2px solid var(--teal);
+    outline-offset: 2px;
 }
 
 .practice-breadcrumb [aria-current="page"] {
-    color: var(--muted);
+    color: var(--navy);
+    font-weight: 700;
+}
+
+/* Reduce the empty space below breadcrumbs without changing other heroes. */
+.practice-page > .services-hero {
+    padding-top: 28px;
+}
+
+/* The section background spans the viewport; the child container stays readable. */
+.practice-page > .practice-section:not(.practice-expectations) {
+    width: 100%;
+    background: #f7f9fa;
+}
+
+@media (max-width: 800px) {
+    .practice-page > .services-hero {
+        padding-top: 24px;
+    }
 }
 
 /* Family & Separation page */
