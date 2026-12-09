@@ -78,7 +78,18 @@
     .family-expectations .family-section-intro {
       margin-bottom: 0;
     }
-    
+    .family-resource-links a {
+      color: var(--teal);
+      font-weight: 600;
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+.family-resource-links a:hover,
+.family-resource-links a:focus-visible {
+  color: var(--navy);
+  text-decoration-thickness: 2px;
+}
     .family-topic-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -308,10 +319,8 @@
           person is required to accept an outcome they do not
           agree with.
         </p>
-        <p>
-          Learn more about
-          <a href="../the-process.html">how mediation works</a>
-          and see our
+        <p class="family-resource-links">Learn more about
+          <a href="../the-process.html">how mediation works</a>  and see our
           <a href="../faq.html#no-agreement">answer about what happens
           when mediation does not result in an agreement</a>.
           For information about Saskatchewan's Early Family Dispute
