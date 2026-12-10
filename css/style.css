@@ -1757,3 +1757,16 @@ main > .about-section {
         margin-bottom: 28px;
     }
 }
+
+/* Keep both sides of practice-area hero scenes visible on tablets. */
+@media (min-width: 801px) and (max-width: 1023px) {
+    .practice-breadcrumb + .services-hero .services-hero-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 40px;
+    }
+
+    .practice-breadcrumb + .services-hero .page-hero-image {
+        aspect-ratio: 4 / 3;
+        height: auto;
+    }
+}
