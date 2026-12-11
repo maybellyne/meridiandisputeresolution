@@ -929,6 +929,11 @@ body.nav-open {
     object-fit: cover;
 }
 
+/* Keep all three scenes in the How We Help image visible at every width. */
+.page-hero-image .services-overview-image {
+    object-fit: contain;
+}
+
 
 /* ==============================
    Site Footer
