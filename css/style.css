@@ -1775,3 +1775,12 @@ main > .about-section {
         height: auto;
     }
 }
+
+/* Keep the consultation image above the form on stacked tablet layouts. */
+@media (min-width: 600px) and (max-width: 800px) {
+    .contact-grid > .page-hero-image {
+        order: -1;
+        max-width: 440px;
+        justify-self: center;
+    }
+}
